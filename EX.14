@@ -1,0 +1,14 @@
+print("NAME:SHAIKH ROZYBUSHRA UIN:251A006")
+print("DATE:17-2-26")
+try:
+    num1=int(input("ENTER FIRST VALUE:"))
+    num2=int(input("ENTER SECOND VALUE:"))
+    division=num1/num2
+except ZeroDivisionError:
+    print("NUMBER CANNOT DIVIDE BY ZERO")
+except ValueError:
+    print("INVALID INPUT")
+else:
+    print("ans",division)
+finally:
+    print("THANK YOU...")
